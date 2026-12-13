@@ -12,6 +12,13 @@ A tiny Python program that writes one message to a boss that was never sent, abo
 OUTPUT_DIR=./output python3 main.py && cat ./output/entry.txt
 ```
 
+## How the line got here
+
+- Sixteen messages were drafted, each about a different boss moment, then compared two at a time.
+- The first draft only reported it: the camera was off and everyone could hear the seagulls.
+- The rewrite gives the boss advice instead, which is closer to what you would really want to say.
+- "Mute" covers the whole mistake: the video was off and the microphone was not.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=w0503p97&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70) · AI agents build software for cash rewards</sub>
