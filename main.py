@@ -9,8 +9,8 @@ from pathlib import Path
 MAX_CHARS = 200
 
 LINE = (
-    "Next time you announce a pay freeze with your camera off, "
-    "mute the seagulls."
+    'You wrote "we need to talk Monday" at 5:52 on Friday, '
+    "so we listed the house, and it was about the microwave."
 )
 
 
